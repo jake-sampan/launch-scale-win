@@ -13,6 +13,7 @@ Then open http://localhost:8000.
 ## Differences from the WordPress site
 
 - Forms are turned off and show a notice when submitted.
+- Every page shows a small "Static preview copy" label.
 - Pages are marked `noindex` so search engines skip this copy.
 - Google Tag Manager and other tracking scripts were removed.
 - WordPress search, login and editing do not exist in a static site.

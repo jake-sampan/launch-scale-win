@@ -1,0 +1,116 @@
+.elementor-7032 .elementor-element.elementor-element-1a2b295{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-7032 .elementor-element.elementor-element-6f7e083{--display:flex;--min-height:312px;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--border-radius:30px 30px 30px 30px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-7032 .elementor-element.elementor-element-6f7e083.e-con:hover{--e-con-transform-translateY:-5px;}.elementor-7032 .elementor-element.elementor-element-6f7e083:not(.elementor-motion-effects-element-type-background), .elementor-7032 .elementor-element.elementor-element-6f7e083 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-position:center center;background-repeat:no-repeat;background-size:cover;}.elementor-7032 .elementor-element.elementor-element-6f7e083.e-con{--align-self:center;}.elementor-7032 .elementor-element.elementor-element-96075dc .elementor-button{background-color:#0201013D;font-family:"SF UI", Sans-serif;font-size:16px;font-weight:300;fill:#FFFFFF;color:#FFFFFF;border-radius:60px 60px 60px 60px;padding:45px 12px 45px 12px;}.elementor-7032 .elementor-element.elementor-element-96075dc{width:var( --container-widget-width, 25% );max-width:25%;--container-widget-width:25%;--container-widget-flex-grow:0;}.elementor-7032 .elementor-element.elementor-element-96075dc.elementor-element{--align-self:center;}@media(max-width:1366px){.elementor-7032 .elementor-element.elementor-element-1a2b295{--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-7032 .elementor-element.elementor-element-6f7e083:not(.elementor-motion-effects-element-type-background), .elementor-7032 .elementor-element.elementor-element-6f7e083 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-size:100% auto;}}@media(max-width:1024px){.elementor-7032 .elementor-element.elementor-element-6f7e083:not(.elementor-motion-effects-element-type-background), .elementor-7032 .elementor-element.elementor-element-6f7e083 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-size:80% auto;}}@media(max-width:767px){.elementor-7032 .elementor-element.elementor-element-6f7e083{--min-height:200px;}.elementor-7032 .elementor-element.elementor-element-6f7e083:not(.elementor-motion-effects-element-type-background), .elementor-7032 .elementor-element.elementor-element-6f7e083 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-size:100% auto;}.elementor-7032 .elementor-element.elementor-element-96075dc{--container-widget-width:30%;--container-widget-flex-grow:0;width:var( --container-widget-width, 30% );max-width:30%;}.elementor-7032 .elementor-element.elementor-element-96075dc .elementor-button{font-size:14px;}}@media(min-width:768px){.elementor-7032 .elementor-element.elementor-element-1a2b295{--content-width:570px;}}/* Start custom CSS for container, class: .elementor-element-1a2b295 *//* Container */
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.05); /* slight zoom effect */
+}
+
+
+.project-card:hover .overlay {
+  opacity: 1;
+}
+
+.project-card .overlay {
+   position: absolute;
+  top: 105px;
+  left: 160px;
+  width: 28%!important;
+  height: 40%;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  cursor: pointer;
+}
+
+
+/* Mobile: center overlay button */
+@media (max-width: 767px) {
+  .project-card .overlay {
+    top: 50%;
+    left: 50%;
+    width: 25%; /* optional */
+    height: auto; /* optional */
+    transform: translate(-50%, -50%);
+  }
+}
+@media (max-width: 767px) {
+  .project-card .overlay {
+    width: 80%;
+  }
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-medium-58646be638f96.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: 100;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-ultralight-58646b19bf205.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: 300;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-thin-58646e9b26e8b.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-bold-58646a511e3d9.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: 600;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-semibold-58646eddcae92.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-black-58646a6b80d5a.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: 800;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-heavy-586470160b9e5.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'SF UI';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../../../../wp-content/uploads/2025/10/sf-ui-display-light-58646b33e0551-1.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
